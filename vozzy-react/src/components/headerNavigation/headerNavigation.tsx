@@ -2,7 +2,7 @@ import { useEffect, useState } from "react";
 import { Link, useNavigate } from "react-router-dom";
 import { obterUsuario } from "../../services/sessaoService";
 import type { Usuario } from "../../types/usuario";
-import "./HeaderNavigation.css";
+import "./headerNavigation.css";
 
 interface HeaderNavigationProps {
   isAdmin?: boolean;
