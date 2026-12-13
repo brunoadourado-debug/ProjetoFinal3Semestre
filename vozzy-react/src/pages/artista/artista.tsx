@@ -5,7 +5,7 @@ import { buscarPorId } from "../../api/generics";
 import type { Artista } from "../../types/artista.ts";
 import type { Musica } from "../../types/musica.ts";
 import ItemMusica from "../../components/itemMusica/itemMusica.tsx";
-import "./Artista.css";
+import "./artista.css";
 
 export function Artista() {
     const { idArtista } = useParams();
