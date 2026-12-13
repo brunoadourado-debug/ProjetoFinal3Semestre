@@ -51,7 +51,7 @@ export function Artista() {
                                 <ItemMusica
                                     key={m.idMusica}
                                     musica={m}
-                                    setMusicaSelecionada={function (m: Musica): void {
+                                    setMusicaSelecionada={function (_m: Musica): void {
                                         throw new Error("Function not implemented.");
                                     }}
                                     musicaSelecionada={null}

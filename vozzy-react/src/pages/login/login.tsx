@@ -4,7 +4,6 @@ import { cadastrar } from "../../api/generics";
 import type { Usuario } from "../../types/usuario";
 import logoVozzy from "../../assets/Logo.png";
 import "./login.css";
-import HeaderNavigation from "../../components/headerNavigation/headerNavigation";
 
 
 interface LoginPayload {

@@ -1,7 +1,7 @@
 import type { RespostaLogin } from "../types/auth.ts";
 import type { Usuario } from "../types/usuario.ts";
 
-type UsuarioSessao = Pick<RespostaLogin["usuario"], "nome" | "email" | "tipoUsuario">;
+export type UsuarioSessao = Pick<RespostaLogin["usuario"], "nome" | "email" | "tipoUsuario">;
 
 export function salvarSessao(dados: RespostaLogin): void {
     sessionStorage.setItem("token", dados.token);

@@ -16,7 +16,7 @@ export function Home() {
 
     const [musicaSelecionada, setMusicaSelecionada] = useState<Musica | null>(null);
     const [artistaSelecionado, setArtistaSelecionado] = useState<Artista | null>(null);
-    const [favorito, setFavorito] = useState(false);
+    const [, setFavorito] = useState(false);
 
     const [tocando, setTocando] = useState(false);
     const audioRef = useRef<HTMLAudioElement | null>(null);

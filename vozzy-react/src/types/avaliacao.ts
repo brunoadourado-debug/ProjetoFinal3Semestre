@@ -1,5 +1,5 @@
 import type { Musica } from "./musica";
-import type { Usuario } from "./Usuario";
+import type { Usuario } from "./usuario";
 
 export interface Avaliacao{
     idAvaliacao: string;
